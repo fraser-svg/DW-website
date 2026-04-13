@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-white text-black font-sans antialiased overflow-hidden m-0 p-0;
+  }
+}
+
+/* Global Texture: Subtle grain overlay */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 50;
+  opacity: 0.03;
+  filter: url(#noiseFilter);
+}
+
+html, body, #root {
+  height: 100%;
+}

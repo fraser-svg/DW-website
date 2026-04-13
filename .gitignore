@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.DS_Store
+.vite/
+
+# Local QA artefacts from Playwright runs
+.playwright-mcp/
+*-mobile-*.png
+*-desktop-*.png
+v[0-9]*-*.png
+FINAL-*.png
+mobile-*.png
+desktop-*.png
+
+# Local-only files
+acorn-services-edinburgh.pdf
