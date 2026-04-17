@@ -225,7 +225,7 @@ export default function App() {
               opacity: 0,
             }}
           >
-            <p className="font-display font-bold text-[6vw] sm:text-[4.5vw] lg:text-[56px] leading-none text-center text-white/40 select-none whitespace-nowrap pt-10 sm:pt-16 pb-6 sm:pb-10 shrink-0">
+            <p className="font-display font-bold text-[6vw] sm:text-[4.5vw] lg:text-[56px] leading-none text-center text-white/30 select-none whitespace-nowrap py-8 sm:py-12 shrink-0">
               Dean &amp; Wiseman
             </p>
             <div
