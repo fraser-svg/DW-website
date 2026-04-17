@@ -4,7 +4,7 @@
 
 @layer base {
   body {
-    @apply bg-white text-black font-sans antialiased overflow-hidden m-0 p-0;
+    @apply bg-white text-black font-sans antialiased m-0 p-0;
   }
 }
 
@@ -23,5 +23,5 @@ body::before {
 }
 
 html, body, #root {
-  height: 100%;
+  min-height: 100%;
 }
