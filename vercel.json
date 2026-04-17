@@ -1,5 +1,13 @@
 {
   "rewrites": [{ "source": "/(.*)", "destination": "/" }],
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "deanandwiseman.com" }],
+      "destination": "https://www.deanandwiseman.com/:path*",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)\\.(mp4|jpg|png|webp|woff2)",
