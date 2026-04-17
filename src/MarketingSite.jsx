@@ -49,7 +49,7 @@ export default function MarketingSite() {
       <section className="bg-surface-400 pt-section-top pb-16">
         <div className="max-w-5xl mx-auto px-6 text-center">
           <h1 className="font-display font-bold text-5xl sm:text-6xl lg:text-[88px] leading-tight text-brand-700">
-            You've read the mirror. Here's what happens next.
+            You've read the Mirror. Here's what happens next.
           </h1>
         </div>
       </section>
@@ -59,16 +59,19 @@ export default function MarketingSite() {
         <div className="max-w-3xl mx-auto px-6">
           <div className="font-display text-[20px] sm:text-[22px] text-text-secondary [&>p+p]:mt-[2em]" style={{ lineHeight: '1.75' }}>
             <p>
-              The call is twenty minutes. We walk through your mirror together. What we found, what it is costing you, and what the first ninety days would look like if we worked together. You'll leave with a clear picture whether we said anything in the letter you did not already know, or whether the numbers change how you think about it.
+              Book twenty minutes. We walk through what we found and what it's costing you.
             </p>
             <p>
-              No pitch deck. No follow-up sequence. If the fit is wrong, we both find out inside twenty minutes and you get your morning back.
+              If it makes sense to work together, here's what the first 30 days look like.
             </p>
             <p>
-              If the fit is right, what you get is straightforward: we handle everything a head of marketing would handle, quietly, in the background, so you can keep doing the work that matters. The homepage that actually sounds like your firm. The press and credentials pulled onto your own domain. The analytics wired so you can see where enquiries come from. The review programme that turns five-star clients into visible proof. The campaigns, the copy, the pages. Built and shipped, not proposed and forgotten.
+              We sit with you and understand where the business is going. Revenue targets. Growth plans. What's working and what isn't. We don't start with tactics. We start with what you're trying to build.
             </p>
             <p>
-              One senior marketer on your account. No juniors. No account managers. No one relaying your brief through people who have never met you.
+              Then we fill the gaps. The ones the Mirror found and the ones that only show up once we're inside. Making sure past clients come back. Making sure the people your clients love are visible before the first call. Making sure the right people find you, not just the ones who already know your name.
+            </p>
+            <p>
+              You'll see it in the numbers.
             </p>
           </div>
         </div>
