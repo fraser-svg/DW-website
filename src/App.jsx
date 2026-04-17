@@ -234,9 +234,14 @@ export default function App() {
               style={{ width: '100%', overflow: 'auto' }}
             />
             {state === 'BOOK' && (
-              <p className="-mt-6 sm:-mt-8 pb-6 text-center font-body text-sm font-medium text-white/80 tracking-wide shrink-0 animate-[pulse_2.4s_ease-in-out_infinite]">
-                Scroll to learn more
-              </p>
+              <div className="-mt-14 sm:-mt-16 pb-6 flex flex-col items-center gap-1 text-white/80 shrink-0 animate-[pulse_2.4s_ease-in-out_infinite]">
+                <p className="text-center font-body text-base sm:text-lg font-medium tracking-wide">
+                  Scroll to learn more
+                </p>
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M6 9l6 6 6-6" />
+                </svg>
+              </div>
             )}
           </div>
         )}
