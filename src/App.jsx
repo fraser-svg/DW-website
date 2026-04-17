@@ -200,13 +200,13 @@ export default function App() {
           }`}
           style={{ opacity: 0 }}
         >
-          <p className="font-display text-2xl sm:text-3xl text-brand-700 mb-8 -translate-y-[18vh] sm:-translate-y-[14vh]">
+          <p className="font-display text-3xl sm:text-4xl text-brand-700 mb-8">
             Has the penny dropped?
           </p>
           <button
             type="button"
             onClick={handleClick}
-            className="relative -translate-y-[18vh] sm:-translate-y-[14vh] group overflow-hidden bg-brand-700 hover:bg-accent-red px-12 py-5 sm:px-16 sm:py-6 cursor-pointer min-h-[44px] transition-colors duration-300"
+            className="relative group overflow-hidden bg-brand-700 hover:bg-accent-red px-12 py-5 sm:px-16 sm:py-6 cursor-pointer min-h-[44px] transition-colors duration-300"
             aria-label="Pick it up?"
           >
             <span className="relative font-display text-2xl sm:text-3xl font-semibold text-white">
@@ -230,7 +230,7 @@ export default function App() {
             </p>
             <div
               id="my-cal-inline-15-min-meeting"
-              className="flex-1 min-h-0 flex items-center justify-center"
+              className="flex-1 min-h-0 flex items-center justify-center -mt-8 sm:-mt-12"
               style={{ width: '100%', overflow: 'auto' }}
             />
             {state === 'BOOK' && (
