@@ -95,7 +95,7 @@ export default function MarketingSite() {
 
         {/* FOOTER WATERMARK */}
         <div className="mt-20">
-          <p className="font-display font-bold text-center text-text-on-dark/[0.04] select-none whitespace-nowrap" style={{ width: '95vw', margin: '0 auto', fontSize: '11.5vw', lineHeight: 1, paddingBottom: 0, marginBottom: 0 }}>
+          <p className="font-display font-bold text-center text-text-on-dark/15 select-none whitespace-nowrap" style={{ width: '95vw', margin: '0 auto', fontSize: '11.5vw', lineHeight: 1, paddingBottom: 0, marginBottom: 0 }}>
             Dean &amp; Wiseman
           </p>
         </div>
