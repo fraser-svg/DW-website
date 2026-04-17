@@ -11,3 +11,4 @@ dist/
 
 # Local-only files
 acorn-services-edinburgh.pdf
+.vercel
