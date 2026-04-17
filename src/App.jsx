@@ -230,11 +230,11 @@ export default function App() {
             </p>
             <div
               id="my-cal-inline-15-min-meeting"
-              className="flex-1 min-h-0 flex items-start justify-center"
+              className="flex-1 min-h-0 flex items-center justify-center"
               style={{ width: '100%', overflow: 'auto' }}
             />
             {state === 'BOOK' && (
-              <p className="py-4 text-center font-body text-sm font-medium text-white/80 tracking-wide shrink-0">
+              <p className="-mt-6 sm:-mt-8 pb-6 text-center font-body text-sm font-medium text-white/80 tracking-wide shrink-0 animate-[pulse_2.4s_ease-in-out_infinite]">
                 Scroll to learn more
               </p>
             )}
